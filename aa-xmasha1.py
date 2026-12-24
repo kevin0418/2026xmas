@@ -54,16 +54,16 @@ st.write("### X-Mas 마니또 하은 에게")
 
 # 설명 텍스트 (bold 및 색상 적용)
 st.markdown("""
-<span class="highlight">2026년 X-Mas 마나또에게 산믈하는 
-성경 이야기  Helen  맛깔나게 여러 각도에서 풀어봅니다.
-<span class="highlight">아래 3편을 의미 있게 보시길</span>  
+<span class="highlight">2026년 X-Mas 마니또에게 선물하는</span><br>
+<span class="highlight">성경 이야기</span><br>
+<span>Helen 이 맛깔나게 여러 각도에서 풀어봅니다.</span><br>
+<span class="highlight">아래 3편을 의미 있게 보시길</span>
 """, unsafe_allow_html=True)
-
 # # 대화 링크 버튼
 st.link_button("대화 를 통해 듣기", "https://youtu.be/RSFMc_Yyd5w")
 
 # Video 링크 버튼
-st.link_button("Video 를 통해 보기", "https://youtu.be/3wKF8FkCLuw")
+st.link_button("Video 를 통해 보기", "https://youtu.be/JyE9uv-kjo0")
 
 
 # 이미지를 불러옵니다.
